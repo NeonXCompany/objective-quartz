@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Objective-Quartz logo">
+  <title>Objective-Quartz</title>
+  <defs>
+    <linearGradient id="gTop" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#9A8CFF"/>
+      <stop offset="1" stop-color="#6A5AF0"/>
+    </linearGradient>
+    <linearGradient id="gLeft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6656EA"/>
+      <stop offset="1" stop-color="#4536C4"/>
+    </linearGradient>
+    <linearGradient id="gRight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4B3CCB"/>
+      <stop offset="1" stop-color="#2C2190"/>
+    </linearGradient>
+    <clipPath id="hex"><path d="M256 20 L460.4 138 V374 L256 492 L51.6 374 V138 Z"/></clipPath>
+  </defs>
+  <!-- crystal body: three facets of a hexagonal quartz prism seen from the top -->
+  <g clip-path="url(#hex)">
+    <path d="M256 20 L460.4 138 L256 256 L51.6 138 Z" fill="url(#gTop)"/>
+    <path d="M51.6 138 L256 256 L256 492 L51.6 374 Z" fill="url(#gLeft)"/>
+    <path d="M460.4 138 L460.4 374 L256 492 L256 256 Z" fill="url(#gRight)"/>
+    <!-- glints -->
+    <path d="M256 20 L330 62.7 L256 105.4 L182 62.7 Z" fill="#ffffff" opacity="0.18"/>
+    <!-- facet edges -->
+    <path d="M51.6 138 L256 256 L460.4 138 M256 256 V492" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <path d="M256 20 L460.4 138 V374 L256 492 L51.6 374 V138 Z" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3" stroke-linejoin="round"/>
+  <!-- monogram OQ drawn with geometry only (no font needed) -->
+  <g fill="none" stroke="#ffffff" stroke-width="30" stroke-linecap="round">
+    <circle cx="176" cy="262" r="56"/>
+    <circle cx="336" cy="262" r="56"/>
+    <path d="M352 288 L396 340" stroke-width="28"/>
+  </g>
+  <!-- quartz sparkle -->
+  <path d="M398 118 L404 138 L424 144 L404 150 L398 170 L392 150 L372 144 L392 138 Z" fill="#ffffff" opacity="0.95" transform="translate(-6 -22) scale(0.8)"/>
+</svg>

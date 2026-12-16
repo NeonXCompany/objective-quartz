@@ -1,0 +1,9 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  var a = [1, 2, 3]
+  set(a == array) = true
+  var i = 5
+  set(i == int) = true
+  printf/n(a[i])
+return end

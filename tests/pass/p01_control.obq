@@ -1,0 +1,60 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  var n = 7
+  set(n == int) = true
+  if n > 10:
+    printf/n("besar")
+  elseif n > 5:
+    printf/n("sedang")
+  else:
+    printf/n("kecil")
+  end
+
+  var total = 0
+  set(total == i64) = true
+  for (int i = 1; i <= 10; i++):
+    total = total + i
+  end
+  printf/n("jumlah 1..10 =" total)
+
+  var k = 0
+  set(k == int) = true
+  while k < 3:
+    printf/n("k=" k)
+    k = k + 1
+  end
+
+  var d = 2
+  set(d == int) = true
+  when d:
+    is 1:
+      printf/n("satu")
+    is 2, 3:
+      printf/n("dua atau tiga")
+    else:
+      printf/n("lain")
+  end
+
+  repeat(3):
+    printf("x")
+  end
+  printf/n("")
+  range(j, 0, 10, 3):
+    print(j)
+  end
+  printf/n("")
+
+  var c = 0
+  set(c == int) = true
+  loop:
+    c = c + 1
+    if c == 2:
+      next
+    end
+    if c > 4:
+      stop
+    end
+    printf/n("c=" c)
+  end
+return end

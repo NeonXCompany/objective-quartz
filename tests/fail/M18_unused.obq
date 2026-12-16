@@ -1,0 +1,7 @@
+// expect: M18
+#include<stdio.h>
+#include<iostream>
+int main:
+  var x = 1
+  set(x == int) = true
+return end

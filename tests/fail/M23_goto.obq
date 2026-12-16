@@ -1,0 +1,7 @@
+// expect: M23
+#include<stdio.h>
+#include<iostream>
+int main:
+  goto fim
+  printf/n("x")
+return end

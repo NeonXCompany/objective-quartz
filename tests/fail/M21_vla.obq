@@ -1,0 +1,9 @@
+// expect: M21
+#include<stdio.h>
+#include<iostream>
+int main:
+  var n = 5
+  set(n == int) = true
+  int a[n];
+  a[0] = n
+return end

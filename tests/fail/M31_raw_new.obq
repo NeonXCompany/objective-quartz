@@ -1,0 +1,7 @@
+// expect: M31
+#include<stdio.h>
+#include<iostream>
+int main:
+  int* p = new int;
+  *p = 1
+return end

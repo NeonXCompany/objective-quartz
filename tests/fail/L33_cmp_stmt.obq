@@ -1,0 +1,9 @@
+// expect: L33
+#include<stdio.h>
+#include<iostream>
+int main:
+  var x = 1
+  set(x == int) = true
+  x == 5
+  printf/n(x)
+return end

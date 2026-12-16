@@ -1,0 +1,10 @@
+// expect: L05
+#include<stdio.h>
+#include<iostream>
+int main:
+  var f = 0.5
+  set(f == number) = true
+  if f == 0.1:
+    printf/n(f)
+  end
+return end

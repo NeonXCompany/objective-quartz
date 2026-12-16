@@ -1,0 +1,12 @@
+// expect: L24
+#include<stdio.h>
+#include<iostream>
+int main:
+  var a = 1
+  set(a == int) = true
+  var b = 2
+  set(b == int) = true
+  if !a == b:
+    printf/n(a)
+  end
+return end

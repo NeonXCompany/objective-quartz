@@ -1,0 +1,6 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  printf/n("keluar")
+  exit(3)
+return end

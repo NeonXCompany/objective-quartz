@@ -1,0 +1,8 @@
+\\ pustaka fungsi (.obh hanya boleh berisi func)
+func(square(i64 x)) -> i64:
+  return x * x
+end
+
+func(greet(strings who)):
+  printf/n("halo", who)
+end

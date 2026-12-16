@@ -1,0 +1,8 @@
+// expect: M17
+#include<stdio.h>
+#include<iostream>
+int main:
+  var x
+  set(x == int) = true
+  printf/n(x)
+return end

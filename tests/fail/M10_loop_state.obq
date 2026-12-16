@@ -1,0 +1,13 @@
+// expect: M10
+#include<stdio.h>
+#include<iostream>
+int main:
+  var i = 0
+  set(i == int) = true
+  var p = new int(1)
+  set(p == int*) = true
+  while i < 3:
+    delete p
+    i = i + 1
+  end
+return end

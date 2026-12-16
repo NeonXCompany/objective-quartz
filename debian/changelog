@@ -1,0 +1,11 @@
+objective-quartz (1.1.0) unstable; urgency=medium
+
+  * Debian packaging of the Objective-Quartz compiler (quaO, qua).
+  * New command 'shared-compile': .obh -> C-ABI shared library (+ header,
+    pkg-config file, optional .deb packages). Manual memory, no GC.
+  * Runtime: SIMD matrix kernels (AVX-512/AVX2 with run-time dispatch, NEON
+    on ARM64) with bit-identical results, 8x faster stdio-based input,
+    optional private output buffer, fast reduction helpers.
+  * New command 'see-proces'; English messages and documentation; new logo.
+
+ -- The Objective-Quartz authors <Euissitiqodariah1188@gmail.com>  Sun, 13 Dec 2026 14:00:00 +0000

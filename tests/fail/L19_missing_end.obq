@@ -1,0 +1,9 @@
+// expect: L19
+#include<stdio.h>
+#include<iostream>
+int main:
+  var a = 1
+  set(a == int) = true
+  if a > 0:
+    printf/n(a)
+return end

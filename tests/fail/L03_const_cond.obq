@@ -1,0 +1,8 @@
+// expect: L03
+#include<stdio.h>
+#include<iostream>
+int main:
+  if 1 == 2:
+    printf/n("x")
+  end
+return end

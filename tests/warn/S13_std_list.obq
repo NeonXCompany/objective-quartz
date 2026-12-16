@@ -1,0 +1,8 @@
+// expect: S13
+#include<stdio.h>
+#include<iostream>
+#include<list>
+int main:
+  std::list<int> daftar = {1, 2, 3}
+  printf/n(daftar.size())
+return end

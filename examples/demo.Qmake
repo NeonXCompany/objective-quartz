@@ -1,0 +1,7 @@
+# makefile Objective-Quartz
+out: build
+flags: --no-lto
+default: all
+target hello: hello.obq
+target vars: vars.obq
+target all: funcs.obq

@@ -1,0 +1,43 @@
+#!/usr/bin/make -f
+# Debian packaging for Objective-Quartz (quaO). The compiler is a single C++20 program that embeds
+# runtime/objq_runtime.hpp, so building needs only g++ and binutils.
+include /usr/share/dpkg/architecture.mk
+include /usr/share/dpkg/buildtools.mk
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+include /usr/share/dpkg/buildflags.mk
+
+PKG = debian/objective-quartz
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	$(CXX) -std=c++20 $(CPPFLAGS) $(CXXFLAGS) -Wall -Wextra -Wno-unused-parameter \
+	  -DOQ_RUNTIME_PATH='"$(CURDIR)/runtime/objq_runtime.hpp"' src/main.cpp $(LDFLAGS) -o quaO
+
+override_dh_auto_test:
+ifeq (,$(filter nocheck,$(DEB_BUILD_OPTIONS)))
+ifeq ($(DEB_BUILD_ARCH),$(DEB_HOST_ARCH))
+	./quaO selftest
+	./quaO test tests
+endif
+endif
+
+override_dh_auto_install:
+	install -D -m 0755 quaO $(PKG)/usr/bin/quaO
+	ln -s quaO $(PKG)/usr/bin/qua
+	install -D -m 0644 runtime/objq_runtime.hpp $(PKG)/usr/include/objq/objq_runtime.hpp
+	install -D -m 0644 branding/logo.svg $(PKG)/usr/share/icons/hicolor/scalable/apps/objective-quartz.svg
+	install -D -m 0644 branding/logo-256.png $(PKG)/usr/share/icons/hicolor/256x256/apps/objective-quartz.png
+
+# Cross builds (e.g. -aarm64) cannot resolve the target's shared libraries; Depends is spelled out in debian/control instead.
+override_dh_shlibdeps:
+ifeq ($(DEB_BUILD_ARCH),$(DEB_HOST_ARCH))
+	dh_shlibdeps
+else
+	echo 'shlibs:Depends=' >> debian/objective-quartz.substvars
+endif
+
+override_dh_auto_clean:
+	rm -f quaO qua
+	find . -name .quaO-build -type d -prune -exec rm -rf {} +

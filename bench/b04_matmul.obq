@@ -1,0 +1,21 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  oq::Matrix ma(500, 500)
+  oq::Matrix mb(500, 500)
+  for (int i = 0; i < 500; i++):
+    for (int j = 0; j < 500; j++):
+      ma(i, j) = (double)((i * 3 + j) % 11) / 4.0
+      mb(i, j) = (double)((i + j * 5) % 13) / 4.0
+    end
+  end
+  auto mc = ma * mb
+  var cs = 0
+  set(cs == i64) = true
+  for (int i = 0; i < 500; i++):
+    for (int j = 0; j < 500; j++):
+      cs = cs + (i64)(mc(i, j) * 16.0)
+    end
+  end
+  printf/n("checksum", cs)
+return end

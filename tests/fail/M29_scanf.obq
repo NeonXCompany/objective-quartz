@@ -1,0 +1,7 @@
+// expect: M29
+#include<stdio.h>
+#include<iostream>
+int main:
+  char buf[16];
+  scanf("%s", buf)
+return end

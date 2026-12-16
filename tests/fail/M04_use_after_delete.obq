@@ -1,0 +1,9 @@
+// expect: M04
+#include<stdio.h>
+#include<iostream>
+int main:
+  var p = new int(1)
+  set(p == int*) = true
+  delete p
+  printf/n(*p)
+return end

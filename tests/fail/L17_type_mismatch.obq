@@ -1,0 +1,8 @@
+// expect: L17
+#include<stdio.h>
+#include<iostream>
+int main:
+  var s = 5
+  set(s == strings) = true
+  printf/n(s)
+return end

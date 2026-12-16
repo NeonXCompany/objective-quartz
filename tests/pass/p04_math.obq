@@ -1,0 +1,33 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  var x = 2.0
+  set(x == number) = true
+  printf/n("sqrt2", std::sqrt(x))
+  var a = 17
+  set(a == int) = true
+  printf/n(a / 5, a % 5)
+  var s = 0.1 + 0.2
+  set(s == number) = true
+  if oq::near(s, 0.3):
+    printf/n("near")
+  end
+  oq::Matrix ma(2, 2)
+  oq::Matrix mb(2, 2)
+  ma(0, 0) = 1
+  ma(0, 1) = 2
+  ma(1, 0) = 3
+  ma(1, 1) = 4
+  mb(0, 0) = 5
+  mb(0, 1) = 6
+  mb(1, 0) = 7
+  mb(1, 1) = 8
+  auto mc = ma * mb
+  printf/n(mc(0, 0), mc(0, 1), mc(1, 0), mc(1, 1))
+  oq::Rng rg(42)
+  var u = rg.uniform()
+  set(u == number) = true
+  if u >= 0.0 and u < 1.0:
+    printf/n("uniform ok")
+  end
+return end

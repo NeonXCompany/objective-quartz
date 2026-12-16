@@ -1,0 +1,5 @@
+// expect: X01
+#include<string>
+func(f(std::string x)) -> i64:
+  return 1
+end

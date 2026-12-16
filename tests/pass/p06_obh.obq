@@ -1,0 +1,7 @@
+#include<stdio.h>
+#include<iostream>
+#use(p06_lib.obh)
+int main:
+  printf/n(square(12))
+  greet("quartz")
+return end

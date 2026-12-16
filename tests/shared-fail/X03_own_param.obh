@@ -1,0 +1,4 @@
+// expect: X03
+func(f(own i64* p)) -> void:
+  delete p
+end

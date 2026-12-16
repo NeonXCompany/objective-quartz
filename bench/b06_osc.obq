@@ -1,0 +1,15 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  var x = 0.0
+  set(x == number) = true
+  var v = 1.0
+  set(v == number) = true
+  var dt = 0.0001
+  set(dt == number) = true
+  for (i64 i = 0; i < 200000000; i++):
+    v = v - x * dt
+    x = x + v * dt
+  end
+  printf/n("x", x)
+return end

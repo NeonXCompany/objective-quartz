@@ -1,0 +1,10 @@
+// expect: M08
+#include<stdio.h>
+#include<iostream>
+int main:
+  loop:
+    var p = new int(1)
+    set(p == int*) = true
+    stop
+  end
+return end

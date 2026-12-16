@@ -1,0 +1,9 @@
+// expect: M30
+#include<stdio.h>
+#include<iostream>
+int main:
+  var p = new int[4]
+  set(p == int*) = true
+  p++
+  delete[] p
+return end

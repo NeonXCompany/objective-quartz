@@ -1,0 +1,9 @@
+// expect: M24
+#include<stdio.h>
+#include<iostream>
+int main:
+  var f = 1.5
+  set(f == number) = true
+  auto p = reinterpret_cast<long*>(&f)
+  printf/n(*p)
+return end

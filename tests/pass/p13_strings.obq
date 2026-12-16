@@ -1,0 +1,11 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  var s = "ab"
+  set(s == strings) = true
+  s = s + "cd"
+  printf/n(s, s.size())
+  printf/n("a")
+  std::cout << "b" << std::endl
+  printf/n("c")
+return end

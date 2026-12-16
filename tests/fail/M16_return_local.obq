@@ -1,0 +1,11 @@
+// expect: M16
+#include<stdio.h>
+#include<iostream>
+func(f(int a)):
+  return &a
+end
+int main:
+  var r = f(3)
+  set(r == int*) = true
+  printf/n(r)
+return end

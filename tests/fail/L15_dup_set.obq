@@ -1,0 +1,9 @@
+// expect: L15
+#include<stdio.h>
+#include<iostream>
+int main:
+  var a = 1
+  set(a == int) = true
+  set(a == i64) = true
+  printf/n(a)
+return end

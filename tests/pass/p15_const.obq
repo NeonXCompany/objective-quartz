@@ -1,0 +1,9 @@
+#include<stdio.h>
+#include<iostream>
+const var LIMIT = 5
+set(LIMIT == int) = true
+consterpx var K = 3
+set(K == int) = true
+int main:
+  printf/n(LIMIT * K)
+return end

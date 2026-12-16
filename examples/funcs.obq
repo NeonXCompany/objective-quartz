@@ -1,0 +1,15 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  func(printing):
+     print/n(printing)
+  end
+
+  func(gerrard(void)):
+     print/n("halo dunia aku di sini")
+  end
+
+  printing("halo dunia")
+  gerrard()
+
+return end

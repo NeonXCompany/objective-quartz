@@ -1,0 +1,11 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  func(fib(i64 n)) -> i64:
+    if n < 2:
+      return n
+    end
+    return fib(n - 1) + fib(n - 2)
+  end
+  printf/n(fib(40))
+return end

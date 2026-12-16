@@ -1,0 +1,6 @@
+#include<stdio.h>       //memulai library dasar c
+#include<iostream>      //memulai ios stream nya c++
+int main:
+  \\ kode objectives quartz kalian
+  printf/n("hello world")
+return end

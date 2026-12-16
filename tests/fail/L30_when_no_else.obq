@@ -1,0 +1,13 @@
+// expect: L30
+#include<stdio.h>
+#include<iostream>
+int main:
+  var a = 1
+  set(a == int) = true
+  when a:
+    is 1:
+      printf/n("satu")
+    is 2:
+      printf/n("dua")
+  end
+return end

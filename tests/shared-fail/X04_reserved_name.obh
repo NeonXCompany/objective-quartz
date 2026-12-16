@@ -1,0 +1,4 @@
+// expect: X04
+func(oq_add(i64 a)) -> i64:
+  return a
+end

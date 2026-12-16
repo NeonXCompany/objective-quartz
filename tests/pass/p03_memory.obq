@@ -1,0 +1,55 @@
+#include<stdio.h>
+#include<iostream>
+func(make(int v)) -> int*:
+  var r = new int(v)
+  set(r == int*) = true
+  return r
+end
+
+func(consume(own int* p)):
+  printf/n("consume", *p)
+  delete p
+end
+
+int main:
+  var p = new int(41)
+  set(p == int*) = true
+  *p = *p + 1
+  printf/n("p=", *p)
+  delete p
+
+  var q = new int[3]
+  set(q == int*) = true
+  q[0] = 1
+  q[1] = 2
+  q[2] = 3
+  printf/n("q=", q[0] + q[1] + q[2])
+  delete[] q
+
+  var m = (int*)malloc(16)
+  set(m == int*) = true
+  m[0] = 7
+  printf/n("m=", m[0])
+  free(m)
+
+  var a1 = new int(5)
+  set(a1 == int*) = true
+  var a2 = move(a1)
+  set(a2 == int*) = true
+  printf/n("a2=", *a2)
+  delete a2
+
+  own buf = alloc(i64, 4)
+  buf[0] = 10
+  buf[3] = 5
+  printf/n("buf", buf[0] + buf[3], buf.len())
+
+  var z = make(9)
+  set(z == int*) = true
+  printf/n("z=", *z)
+  delete z
+
+  var w = new int(3)
+  set(w == int*) = true
+  consume(move(w))
+return end

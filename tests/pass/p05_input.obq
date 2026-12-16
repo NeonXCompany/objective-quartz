@@ -1,0 +1,10 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  var n = input()
+  set(n == int) = true
+  var line = input()
+  set(line == strings) = true
+  printf/n("n=", n * 2)
+  printf/n("line=", line)
+return end

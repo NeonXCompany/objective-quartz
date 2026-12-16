@@ -1,0 +1,11 @@
+// expect: M13
+#include<stdio.h>
+#include<iostream>
+int main:
+  var p = new int(1)
+  set(p == int*) = true
+  var q = move(p)
+  set(q == int*) = true
+  printf/n(*p)
+  delete q
+return end

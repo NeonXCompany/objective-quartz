@@ -1,0 +1,8 @@
+// expect: M27
+#include<stdio.h>
+#include<iostream>
+var g = 1
+set(g == int) = true
+int main:
+  printf/n(g)
+return end

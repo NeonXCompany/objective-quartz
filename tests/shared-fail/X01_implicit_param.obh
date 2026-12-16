@@ -1,0 +1,4 @@
+// expect: X01
+func(f):
+  printf/n(f)
+end

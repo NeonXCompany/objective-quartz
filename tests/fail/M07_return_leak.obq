@@ -1,0 +1,17 @@
+// expect: M07
+#include<stdio.h>
+#include<iostream>
+func(f(int n)) -> int:
+  var p = new int(1)
+  set(p == int*) = true
+  if n > 0:
+    return 1
+  end
+  delete p
+  return 0
+end
+int main:
+  var r = f(1)
+  set(r == int) = true
+  printf/n(r)
+return end

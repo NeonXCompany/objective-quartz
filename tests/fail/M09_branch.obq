@@ -1,0 +1,12 @@
+// expect: M09
+#include<stdio.h>
+#include<iostream>
+int main:
+  var p = new int(1)
+  set(p == int*) = true
+  var c = 1
+  set(c == int) = true
+  if c > 0:
+    delete p
+  end
+return end

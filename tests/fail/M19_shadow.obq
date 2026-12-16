@@ -1,0 +1,12 @@
+// expect: M19
+#include<stdio.h>
+#include<iostream>
+int main:
+  var x = 1
+  set(x == int) = true
+  if x > 0:
+    var x = 2
+    set(x == int) = true
+    printf/n(x)
+  end
+return end

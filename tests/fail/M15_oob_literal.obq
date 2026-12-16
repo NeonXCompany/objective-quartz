@@ -1,0 +1,8 @@
+// expect: M15
+#include<stdio.h>
+#include<iostream>
+int main:
+  own b = alloc(i64, 8)
+  b[10] = 1
+  printf/n(b[0])
+return end

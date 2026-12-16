@@ -1,0 +1,14 @@
+// expect: L29
+#include<stdio.h>
+#include<iostream>
+int main:
+  var a = 1
+  set(a == int) = true
+  if a > 5:
+    printf/n("a")
+  elseif a > 5:
+    printf/n("b")
+  else:
+    printf/n("c")
+  end
+return end

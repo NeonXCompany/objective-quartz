@@ -1,0 +1,43 @@
+#include<stdio.h>
+#include<iostream>
+#include<sys/syscall.h>
+struct Titik {
+  double x;
+  double y;
+};
+int main:
+  var a = 6
+  set(a == int) = true
+  var b = 3
+  set(b == int) = true
+  printf/n(a bitand b, a bitor b, a xor b, compl a)
+  const var tetap = 10
+  set(tetap == int) = true
+  consterpx var kx = 4
+  set(kx == int) = true
+  printf/n(tetap + kx)
+  var tx = 7
+  set(tx == int) = true
+  tx and_eq 3
+  printf/n(tx)
+  unsigned int u = 5
+  volatile int vv = 2
+  printf/n(u + vv)
+  Titik t = {1.5, 2.5}
+  printf/n(t.x + t.y)
+  auto kuadrat = [](int v) { return v * v; }
+  printf/n(kuadrat(9))
+  var nama = input("nama? ")
+  set(nama == strings) = true
+  var umur = input("umur? ")
+  set(umur == int) = true
+  printf/n("halo", nama, "umur", umur)
+  std::fflush(stdout)
+  syscall(SYS_write, 1, "via syscall\n", 12)
+  std::string s = "std ok"
+  std::cout << s << std::endl
+  var angka = 0
+  set(angka == int) = true
+  std::cin >> angka
+  printf/n("cin", angka)
+return end

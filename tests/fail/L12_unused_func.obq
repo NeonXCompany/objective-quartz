@@ -1,0 +1,9 @@
+// expect: L12
+#include<stdio.h>
+#include<iostream>
+func(tak_terpakai(i64 a)) -> i64:
+  return a
+end
+int main:
+  printf/n("x")
+return end

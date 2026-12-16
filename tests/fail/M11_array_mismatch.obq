@@ -1,0 +1,8 @@
+// expect: M11
+#include<stdio.h>
+#include<iostream>
+int main:
+  var p = new int[3]
+  set(p == int*) = true
+  delete p
+return end

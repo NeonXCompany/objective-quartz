@@ -1,0 +1,10 @@
+// expect: L09
+#include<stdio.h>
+#include<iostream>
+int main:
+  var x = 1
+  set(x == i64) = true
+  var y = x << 70
+  set(y == i64) = true
+  printf/n(y)
+return end

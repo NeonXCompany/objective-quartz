@@ -1,0 +1,12 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  var v = 42
+  set(v == int) = true
+  printf/n("v=%d hex=%x", v, v)
+  print("a")
+  print("b")
+  printf/n("")
+  write("w1", "w2")
+  write("\n")
+return end

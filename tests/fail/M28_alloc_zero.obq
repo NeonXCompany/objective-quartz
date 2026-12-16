@@ -1,0 +1,7 @@
+// expect: M28
+#include<stdio.h>
+#include<iostream>
+int main:
+  own b = alloc(i64, 0)
+  printf/n(b.len())
+return end

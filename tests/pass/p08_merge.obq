@@ -1,0 +1,7 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  printf/n("baris satu")
+  printf/n("baris dua")
+  printf/n("baris tiga")
+return end

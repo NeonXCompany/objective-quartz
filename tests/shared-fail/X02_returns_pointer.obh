@@ -1,0 +1,4 @@
+// expect: X02
+func(f()) -> i64*:
+  return nullptr
+end

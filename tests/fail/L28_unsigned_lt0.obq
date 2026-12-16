@@ -1,0 +1,10 @@
+// expect: L28
+#include<stdio.h>
+#include<iostream>
+int main:
+  var u = 5
+  set(u == u32) = true
+  if u < 0:
+    printf/n(u)
+  end
+return end

@@ -1,0 +1,7 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  var x = 3
+  set(x == int) = true
+  check(x > 5, "x must be > 5")
+return end

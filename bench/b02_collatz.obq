@@ -1,0 +1,25 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  var best = 0
+  set(best == i64) = true
+  var bestn = 0
+  set(bestn == i64) = true
+  for (i64 n = 1; n < 3000000; n++):
+    i64 x = n
+    i64 steps = 0
+    while x != 1:
+      if x % 2 == 0:
+        x = x / 2
+      else:
+        x = 3 * x + 1
+      end
+      steps = steps + 1
+    end
+    if steps > best:
+      best = steps
+      bestn = n
+    end
+  end
+  printf/n("best", bestn, best)
+return end

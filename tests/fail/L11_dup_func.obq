@@ -1,0 +1,12 @@
+// expect: L11
+#include<stdio.h>
+#include<iostream>
+func(f(i64 a)) -> i64:
+  return a
+end
+func(f(i64 a)) -> i64:
+  return a + 1
+end
+int main:
+  printf/n(f(1))
+return end

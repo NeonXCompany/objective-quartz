@@ -1,0 +1,10 @@
+// expect: M05
+#include<stdio.h>
+#include<iostream>
+int main:
+  var x = 1
+  set(x == int) = true
+  var q = &x
+  set(q == int*) = true
+  delete q
+return end

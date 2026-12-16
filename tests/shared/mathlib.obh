@@ -1,0 +1,45 @@
+\\ A small Objective-Quartz library exported as a C-ABI shared library.
+#include<cmath>
+func(_twice(number x)) -> number:
+  return x * 2.0
+end
+
+func(square(i64 x)) -> i64:
+  return x * x
+end
+
+func(hypot2(number a, number b)) -> number:
+  return std::sqrt(a * a + b * b)
+end
+
+func(scale(number x)) -> number:
+  return _twice(x)
+end
+
+func(greet(strings who)) -> strings:
+  return "hello, " + who
+end
+
+func(sum_array(const number* p, i64 n)) -> number:
+  var s = 0.0
+  set(s == number) = true
+  for (i64 i = 0; i < n; i++):
+    s = s + p[i]
+  end
+  return s
+end
+
+func(fill_squares(i64* out, i64 n)) -> void:
+  for (i64 i = 0; i < n; i++):
+    out[i] = i * i
+  end
+end
+
+func(dot3(const number* a, const number* b)) -> number:
+  return oq::dotf(a, b, 3)
+end
+
+func(checked_div(i64 a, i64 b)) -> i64:
+  check(b != 0, "division by zero")
+  return a / b
+end

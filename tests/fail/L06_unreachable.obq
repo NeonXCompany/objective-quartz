@@ -1,0 +1,9 @@
+// expect: L06
+#include<stdio.h>
+#include<iostream>
+int main:
+  loop:
+    stop
+    printf/n("never")
+  end
+return end

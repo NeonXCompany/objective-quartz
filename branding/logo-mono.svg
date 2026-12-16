@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Objective-Quartz logo (monochrome)">
+  <title>Objective-Quartz</title>
+  <path d="M256 20 L460.4 138 V374 L256 492 L51.6 374 V138 Z" fill="#111111"/>
+  <path d="M51.6 138 L256 256 L460.4 138 M256 256 V492" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="none" stroke="#ffffff" stroke-width="30" stroke-linecap="round">
+    <circle cx="176" cy="262" r="56"/>
+    <circle cx="336" cy="262" r="56"/>
+    <path d="M352 288 L396 340" stroke-width="28"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  var a = [3, 1, 4, 1, 5]
+  set(a == array) = true
+  a.push(9)
+  var s = 0
+  set(s == i64) = true
+  for (int i = 0; i < a.len(); i++):
+    s = s + a[i]
+  end
+  printf/n("n=" a.len() "sum=" s)
+
+  var f = [0.1, 0.2, 0.3]
+  set(f == array) = true
+  printf/n(oq::ksum(f))
+  printf/n(0.1 + 0.2)
+
+  var m = [[1, 2], [3, 4]]
+  set(m == array) = true
+  printf/n(m[1][0])
+return end

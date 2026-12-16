@@ -1,0 +1,16 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  func(fact(i64 n)) -> i64:
+    if n <= 1:
+      return 1
+    end
+    return n * fact(n - 1)
+  end
+  func(add(i64 a, i64 b)) -> i64:
+    return a + b
+  end
+  printf/n("fact10=", fact(10))
+  printf/n("add=", add(2, 3))
+  check(add(1, 1) == 2, "aritmetika rusak")
+return end

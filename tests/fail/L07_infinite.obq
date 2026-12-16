@@ -1,0 +1,8 @@
+// expect: L07
+#include<stdio.h>
+#include<iostream>
+int main:
+  loop:
+    printf/n("x")
+  end
+return end

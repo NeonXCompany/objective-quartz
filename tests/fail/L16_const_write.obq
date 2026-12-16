@@ -1,0 +1,9 @@
+// expect: L16
+#include<stdio.h>
+#include<iostream>
+int main:
+  const var c = 1
+  set(c == int) = true
+  c = 2
+  printf/n(c)
+return end

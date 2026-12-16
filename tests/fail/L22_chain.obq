@@ -1,0 +1,10 @@
+// expect: L22
+#include<stdio.h>
+#include<iostream>
+int main:
+  var x = 5
+  set(x == int) = true
+  if 0 < x < 10:
+    printf/n(x)
+  end
+return end

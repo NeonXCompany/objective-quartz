@@ -1,0 +1,20 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  own comp = alloc(u8, 20000001)
+  var cnt = 0
+  set(cnt == i64) = true
+  for (i64 i = 2; i * i <= 20000000; i++):
+    if comp[i] == 0:
+      for (i64 j = i * i; j <= 20000000; j += i):
+        comp[j] = 1
+      end
+    end
+  end
+  for (i64 i = 2; i <= 20000000; i++):
+    if comp[i] == 0:
+      cnt = cnt + 1
+    end
+  end
+  printf/n("primes", cnt)
+return end

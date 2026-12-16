@@ -1,0 +1,10 @@
+// expect: L20
+#include<stdio.h>
+#include<iostream>
+int main:
+  var a = 1
+  set(a == int) = true
+  else:
+    printf/n(a)
+  end
+return end

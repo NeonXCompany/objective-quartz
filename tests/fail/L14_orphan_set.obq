@@ -1,0 +1,7 @@
+// expect: L14
+#include<stdio.h>
+#include<iostream>
+int main:
+  set(z == int) = true
+  printf/n("x")
+return end

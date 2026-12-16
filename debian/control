@@ -1,0 +1,24 @@
+Source: objective-quartz
+Section: devel
+Priority: optional
+Maintainer: The Objective-Quartz authors <Euissitiqodariah1188@gmail.com>
+Build-Depends: debhelper-compat (= 13), g++ (>= 4:11), binutils
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Homepage: https://example.invalid/objective-quartz
+
+Package: objective-quartz
+Architecture: amd64 arm64
+Depends: ${shlibs:Depends}, ${misc:Depends}, g++ (>= 4:11), libc6 (>= 2.34), libstdc++6 (>= 11)
+Recommends: libc6-dev
+Suggests: g++-aarch64-linux-gnu | g++-x86-64-linux-gnu, qemu-user, dpkg-dev
+Description: compiled low-level language with a borrow checker, built on C++ (CLLM compiler)
+ Objective-Quartz is a compiled (not interpreted) low-level language. The CLLM
+ compiler checks a program with a borrow checker and a logic checker,
+ translates it to C++20 and builds a native binary with g++ for x86_64 or
+ ARM64 (v8a/v9a).
+ .
+ Besides the quaO / qua compiler this package installs the runtime header,
+ documentation, examples and a man page. 'quaO shared-compile' turns a .obh
+ function library into a C-ABI shared library with a header, a pkg-config
+ file and, with --deb, ready-to-install Debian packages.

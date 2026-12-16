@@ -1,0 +1,8 @@
+// expect: M26
+#include<stdio.h>
+#include<iostream>
+int main:
+  own b = alloc(i64, 4)
+  b[0] = 1
+  free(b)
+return end

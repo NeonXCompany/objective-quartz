@@ -1,0 +1,9 @@
+// expect: M25
+#include<stdio.h>
+#include<iostream>
+int main:
+  var p = (int*)malloc(8)
+  set(p == int*) = true
+  p = realloc(p, 16)
+  free(p)
+return end

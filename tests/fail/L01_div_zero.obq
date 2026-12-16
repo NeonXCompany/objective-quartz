@@ -1,0 +1,8 @@
+// expect: L01
+#include<stdio.h>
+#include<iostream>
+int main:
+  var x = 5 / 0
+  set(x == int) = true
+  printf/n(x)
+return end

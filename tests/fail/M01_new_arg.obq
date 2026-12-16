@@ -1,0 +1,6 @@
+// expect: M01
+#include<stdio.h>
+#include<iostream>
+int main:
+  std::cout << (new int(3)) << 1
+return end

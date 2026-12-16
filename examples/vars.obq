@@ -1,0 +1,14 @@
+#include<stdio.h>
+#include<iostream>
+int main:
+  var gerrard = 2
+  var desimal = 0.1
+  var angka = 2
+  var text = "hai"
+
+  set(gerrard == int) = true
+  set(desimal == float) = true
+  set(angka == number) = true
+  set(text == strings) = true
+  printf/n(gerrard desimal angka text)
+return end

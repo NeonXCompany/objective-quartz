@@ -1,0 +1,141 @@
+.TH QUAO 1 "December 2026" "Objective-Quartz 1.1.0" "Objective-Quartz Manual"
+.SH NAME
+quaO, qua \- Objective-Quartz compiler (CLLM)
+.SH SYNOPSIS
+.B quaO
+.I command
+.RI [ arguments ]
+.br
+.B qua
+.I command
+.RI [ arguments ]
+.SH DESCRIPTION
+Objective-Quartz is a compiled (not interpreted) low-level programming language.
+.B quaO
+checks a program with a borrow checker and a logic checker, translates it to C++20 and builds a native binary
+with
+.BR g++ (1)
+for x86_64 or ARM64 (v8a/v9a).
+.B qua
+is the same program under a second name; both accept every command.
+.PP
+Source files use the extensions
+.B .obq
+(programs),
+.B .obh
+(function libraries) and
+.B .Qmake
+(build files). There is no garbage collector: memory is managed manually and checked statically.
+.SH COMMANDS
+.TP
+.BI compile " file.obq"
+Compile to a native binary (six CLLM stages) and print its path.
+.TP
+.BI run " file.obq " "[options] [\-\- args]"
+Compile, then run; the program's exit status is returned.
+.TP
+.BI see\-proces " file.obq " "[\-\-run] [\-\-brief] [\-\-only N]"
+Show every compile stage with real data (statement classification, ownership trace, generated C++,
+optimiser rewrites, gcc command) and, with \-\-run, the child process (pid, status, times, peak memory).
+.TP
+.BI shared\-compile " lib.obh " "[options]"
+Compile a function library into a C-ABI shared library with a header and a pkg-config file.
+With \-\-deb also build the Debian packages libNAMEn and libNAME\-dev. Options: \-\-name, \-\-version X.Y.Z,
+\-\-out DIR, \-\-deb, \-\-maintainer, \-\-description, \-\-arch, \-\-cxx, \-\-isa (default: portable), \-\-no\-lto.
+.TP
+.BI check " file.obq"
+Run only the borrow checker and logic checker.
+.TP
+.BI emit " file.obq"
+Print the generated C++.
+.TP
+.BI asm " file.obq"
+Produce assembly.
+.TP
+.BI make " file.Qmake " [target]
+Build the targets of a .Qmake file.
+.TP
+.BI verify " file.obq"
+Build with AddressSanitizer, UndefinedBehaviorSanitizer and LeakSanitizer and run the program.
+.TP
+.BR test " [" dir ]
+Run the test suite (pass/, fail/, warn/, rt/, shared/, shared\-fail/).
+.TP
+.BR bench " [" dir ]
+Compare against g++ \-O2 and \-O3.
+.TP
+.B rules, rules\-mem, rules\-logic, rules\-speed
+List the rules. \fBexplain\fR \fIID\fR explains one rule.
+.TP
+.B keywords, types
+List the keywords and data types.
+.TP
+.BR new ", " init ", " clean
+Create a source file, create a project, remove .quaO\-build directories.
+.TP
+.BR size ", " stats ", " deps ", " tokens ", " blocks ", " fmt ", " passes ", " time
+Inspection and formatting helpers.
+.TP
+.BR version ", " arch ", " flags ", " doctor ", " help ", " selftest ", " shell
+Information, diagnosis and an interactive shell.
+.SH OPTIONS
+These apply to the build commands.
+.TP
+.BI \-o " file"
+Output file.
+.TP
+.BI \-\-arch " x86_64|arm64"
+Target architecture (default: the host, from uname). A different target needs \-\-cxx.
+.TP
+.BI \-\-isa " isa"
+arm64: native, portable, v8a, v9a. x86_64: native, portable, v2, v3, v4.
+.TP
+.BI \-\-cxx " g++"
+C++ compiler to use, for example aarch64\-linux\-gnu\-g++.
+.TP
+.B \-\-pgo
+Two-stage profile-guided optimisation (optional).
+.TP
+.B \-\-unsafe\-fast
+Disable array and buffer bounds checks.
+.TP
+.B \-\-no\-lto
+Do not use link-time optimisation.
+.TP
+.B \-\-static
+Link statically.
+.TP
+.B \-q
+Quiet.
+.SH FILES
+.TP
+.I .quaO\-build/NAME/
+Generated C++ and runtime header, next to the source.
+.TP
+.I /usr/include/objq/objq_runtime.hpp
+The runtime header (namespace oq), usable from plain C++.
+.TP
+.I /usr/share/doc/objective\-quartz/
+Documentation and examples.
+.SH ENVIRONMENT
+.TP
+.B OQ_KERNEL
+Force the matrix kernel used by compiled programs: scalar, avx2, avx512 or neon (for testing).
+.SH EXIT STATUS
+0 on success, 1 on a compile, test or verification failure, 2 on a usage error. A compiled program that violates a
+run-time contract (bounds check, check(), unreachable) is terminated with SIGABRT.
+.SH EXAMPLES
+.nf
+quaO run hello.obq
+quaO see\-proces hello.obq \-\-run
+quaO compile app.obq \-\-arch arm64 \-\-cxx aarch64\-linux\-gnu\-g++ \-\-isa v8a \-\-static
+quaO shared\-compile mathlib.obh \-\-version 1.2.0 \-\-deb
+.fi
+.SH SEE ALSO
+.BR g++ (1),
+.BR dpkg\-deb (1),
+.BR pkg\-config (1)
+.PP
+Full documentation: /usr/share/doc/objective\-quartz/index.md
+.SH LICENSE
+GNU General Public License, version 3 or later.

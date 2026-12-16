@@ -1,0 +1,8 @@
+// expect: L31
+#include<stdio.h>
+#include<iostream>
+int main:
+  repeat(0):
+    printf/n("x")
+  end
+return end
