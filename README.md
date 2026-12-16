@@ -75,4 +75,10 @@ Start at [docs/index.md](docs/index.md):
 ## License
 GNU General Public License v3.0 or later (`GPL-3.0-or-later`). See [LICENSE](LICENSE). Read the note about the runtime that is embedded in compiled binaries in the [FAQ](docs/08-faq-limitations-license.md#license).
 
+
+This project is licensed under the **GNU General Public License v3.0** — see the [LICENSE.txt](LICENSE.txt) file for details.
+
+**Runtime Exception:** Output executables and object code compiled using this toolchain (including injected runtime routines) are governed by the **GCC Runtime Library Exception v3.1** — see [COPYING.RUNTIME](COPYING.RUNTIME). You are free to distribute your compiled programs under any license of your choice, including proprietary or commercial terms.
+
+
 Copyright (C) 2026 The Objective-Quartz authors.
