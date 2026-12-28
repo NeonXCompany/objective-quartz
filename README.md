@@ -85,6 +85,8 @@ This project is licensed under the **GNU General Public License v3.0** — see t
 
 Download the archive directly:
 * **[objective-quartz-selfhost-1.6.0.tar.gz](https://github.com/NeonXCompany/objective-quartz/releases/download/Selfhosted/objective-quartz-selfhost-1.6.0.tar.gz)**
+
+  
 [![Download 1.3.1 version](https://img.shields.io/badge/Download-Self--hosted%20v1.3.1-blue?style=for-the-badge&logo=github)](https://github.com/NeonXCompany/objective-quartz/releases/download/Selfhosted/objective-quartz-selfhost-1.3.1.tar.gz)
 
 
