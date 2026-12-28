@@ -1,24 +1,24 @@
 # Self-Hosted Status
 
-Objective Quartz is now **95% self-hosted** and stable. Most of the language is already running on itself—the only piece left to migrate is the runtime.
+Objective Quartz is now **100% self-hosted** and stable. all of the language is now 100% objective quartz 
 
 ## Download
 
-Grab the `1.3.1` self-hosted package from releases:
+Grab the `1.6.0` self-hosted package from releases:
 
-- [objective-quartz-selfhost-1.3.1.tar.gz](https://github.com/NeonXCompany/objective-quartz/releases/download/Selfhosted/objective-quartz-selfhost-1.3.1.tar.gz)
+- [objective-quartz-selfhost-1.6.0.tar.gz](https://github.com/NeonXCompany/objective-quartz/releases/download/Selfhosted/objective-quartz-selfhost-1.6.0.tar.gz)
 
 Or via terminal:
 
 ```bash
-wget https://github.com/NeonXCompany/objective-quartz/releases/download/Selfhosted/objective-quartz-selfhost-1.3.1.tar.gz
-tar -xzf objective-quartz-selfhost-1.3.1.tar.gz
+wget [https://github.com/NeonXCompany/objective-quartz/releases/download/Selfhosted/objective-quartz-selfhost-1.6.0.tar.gz](https://github.com/NeonXCompany/objective-quartz/releases/download/Selfhosted/objective-quartz-selfhost-1.6.0.tar.gz)
+tar -xzf objective-quartz-selfhost-1.6.0.tar.gz
 ```
 
 ## Status
 
-- **Progress:** 95% (stable)
+- **Progress:** 100% (stable)
 - **Done:** Core language & compiler (`.obq` / `.obh`)
 - **Remaining:** Runtime (final 5% for full 100% self-hosting)
 
-More updates once the runtime is fully moved over.
+
