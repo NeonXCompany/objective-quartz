@@ -81,16 +81,12 @@ This project is licensed under the **GNU General Public License v3.0** — see t
 **Runtime Exception:** Output executables and object code compiled using this toolchain (including injected runtime routines) are governed by the **GCC Runtime Library Exception v3.1** — see [COPYING.RUNTIME](COPYING.RUNTIME). You are free to distribute your compiled programs under any license of your choice, including proprietary or commercial terms.
 
 
-### Download Self-hosted Version (v1.3.1)
+### Download Self-hosted Version (v1.6.0 or 1.3.1)
 
 Download the archive directly:
-* **[objective-quartz-selfhost-1.3.1.tar.gz](https://github.com/NeonXCompany/objective-quartz/releases/download/Selfhosted/objective-quartz-selfhost-1.3.1.tar.gz)**
-[![Download Self-hosted version](https://img.shields.io/badge/Download-Self--hosted%20v1.3.1-blue?style=for-the-badge&logo=github)](https://github.com/NeonXCompany/objective-quartz/releases/download/Selfhosted/objective-quartz-selfhost-1.3.1.tar.gz)
+* **[objective-quartz-selfhost-1.6.0.tar.gz](https://github.com/NeonXCompany/objective-quartz/releases/download/Selfhosted/objective-quartz-selfhost-1.6.0.tar.gz)**
+[![Download 1.3.1 version](https://img.shields.io/badge/Download-Self--hosted%20v1.3.1-blue?style=for-the-badge&logo=github)](https://github.com/NeonXCompany/objective-quartz/releases/download/Selfhosted/objective-quartz-selfhost-1.3.1.tar.gz)
 
-Or via the terminal:
-```bash
-wget https://github.com/NeonXCompany/objective-quartz/releases/download/Selfhosted/objective-quartz-selfhost-1.3.1.tar.gz
-tar -xzf objective-quartz-selfhost-1.3.1.tar.gz
-```
+
 
 Copyright (C) 2026 The Objective-Quartz authors.
