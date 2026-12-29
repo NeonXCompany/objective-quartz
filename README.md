@@ -90,5 +90,21 @@ Download the archive directly:
 [![Download 1.3.1 version](https://img.shields.io/badge/Download-Self--hosted%20v1.3.1-blue?style=for-the-badge&logo=github)](https://github.com/NeonXCompany/objective-quartz/releases/download/Selfhosted/objective-quartz-selfhost-1.3.1.tar.gz)
 
 
+[![Download direct binary]
+## Downloads
+
+Ready binaries are available on the [releases page](https://github.com/NeonXCompany/objective-quartz/releases/tag/binary):
+
+| Architecture | Download |
+| --- | --- |
+| x64 | [quaO-X64-VERSION](https://github.com/NeonXCompany/objective-quartz/releases/download/binary/quaO-X64-VERSION) |
+| ARM64 | [quaO-ARM64-VERSION](https://github.com/NeonXCompany/objective-quartz/releases/download/binary/quaO-ARM64-VERSION) |
+
+### Quick start
+1 download the binary
+2 rename the binary to quaO
+and finish
+only for linux
+
 
 Copyright (C) 2026 The Objective-Quartz authors.
